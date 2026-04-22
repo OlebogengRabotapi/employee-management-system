@@ -1,2 +1,19 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Java source files
+*.java text eol=lf
+
+# Markdown files
+*.md text eol=lf
+
+# Properties files
+*.properties text eol=lf
+
+# XML files
+*.xml text eol=lf
+
+# Binary files
+*.jar binary
+*.class binary
+*.form binary
